@@ -1,0 +1,24 @@
+salulink-specialist-aid
+├── src
+│   ├── components
+│   │   ├── claims
+│   │   │   └── index.ts
+│   │   ├── conditions
+│   │   │   └── index.ts
+│   │   └── documentation
+│   │       └── index.ts
+│   ├── services
+│   │   ├── icd10
+│   │   │   └── index.ts
+│   │   └── evidence
+│   │       └── index.ts
+│   ├── models
+│   │   └── index.ts
+│   ├── utils
+│   │   └── index.ts
+│   └── app.ts
+├── tests
+│   └── index.test.ts
+├── package.json
+├── tsconfig.json
+└── README.md
